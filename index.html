@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YVcarz - Luxury Cars</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #111;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        nav {
+            background-color: #222;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ff9800;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .cars {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .car {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .car h2 {
+            margin: 10px 0;
+            color: #111;
+        }
+        .car p {
+            margin: 5px 0;
+            font-size: 1.1rem;
+            color: #555;
+        }
+        footer {
+            background-color: #111;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+        footer a {
+            color: #ff9800;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+        .terms, .contact {
+            margin: 40px 0;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .terms h3, .contact h3 {
+            margin-top: 0;
+            color: #111;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>YVcarz</h1>
+        <p>Luxury Cars, Premium Experience</p>
+    </header>
+    <nav>
+        <a href="#cars">Cars</a>
+        <a href="#contact">Contact</a>
+        <a href="#terms">Terms & Policy</a>
+    </nav>
+    <div class="container">
+        <section id="cars">
+            <h2>Our Cars & Pricing</h2>
+            <div class="cars">
+                <div class="car">
+                    <h2>Rolls Royce Phantom</h2>
+                    <p>Price: $450,000</p>
+                </div>
+                <div class="car">
+                    <h2>Ferrari SF90</h2>
+                    <p>Price: $550,000</p>
+                </div>
+                <div class="car">
+                    <h2>Lamborghini Aventador</h2>
+                    <p>Price: $600,000</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h3>Contact Us</h3>
+            <p>Email: <a href="mailto:contact@yvcarz.com">contact@yvcarz.com</a></p>
+            <p>Phone: +1 234 567 8901</p>
+            <p>Location: 123 Luxury Street, AutoCity, USA</p>
+        </section>
+
+        <section id="terms" class="terms">
+            <h3>Terms & Policy</h3>
+            <p>All information on this website is fictional and for demonstration purposes only. Prices may vary. YVcarz does not take responsibility for any use of this website for real transactions.</p>
+            <p>By using this website, you agree to our fake Terms & Policy.</p>
+        </section>
+    </div>
+    <footer>
+        <p>&copy; 2025 YVcarz. All rights reserved.</p>
+        <p>
+            <a href="#cars">Cars</a> | 
+            <a href="#contact">Contact</a> | 
+            <a href="#terms">Terms & Policy</a>
+        </p>
+    </footer>
+</body>
+</html>
